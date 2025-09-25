@@ -1,0 +1,14 @@
+﻿"Symbol";"Value";"Unit";
+"SUPPLIER_NAME";"RS Components";"";
+"TraceParts.PartVersion";"1.0.1";"";
+"SUPPLIER";"Molex";"";
+"TraceParts.PartNumber";"90-08072022-044130";"";
+"TraceParts.PartLanguage";"en";"";
+"DESIGN";"USB B CONNECTOR, KINKED";"";
+"TraceParts.InstanceId";"90-08072022-0441308O33NWCI3JX8T91PZYE3FF545";"";
+"TraceParts.PartTitle";"USB B CONNECTOR, KINKED";"";
+"REFERENCE";"67068-7041";"";
+"Buy_Now";"https://uk.rs-online.com/web/p/products/5151989P?cm_mmc=en-ds-_-mcad-_-traceparts-_-5151989P";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"Part_Number_EShop_URL";"https://uk.rs-online.com/web/p/products/5151989P?cm_mmc=en-ds-_-mcad-_-traceparts-_-5151989P";"";
+"rs_stock_number";"5151989P";"";

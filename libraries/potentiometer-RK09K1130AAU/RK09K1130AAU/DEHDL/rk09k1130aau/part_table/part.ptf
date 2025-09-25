@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'RK09K1130AAU'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "ALPS Electric", "RK09K1130AAU" (!) = "", "RK09K1130AAU", "Other", "688-RK09K1130AAU", "https://www.mouser.co.uk/ProductDetail/Alps-Alpine/RK09K1130AAU?qs=nR5Mw3RKkX5HP5su8yRQ2A%3D%3D", "Alps RK09K Series Potentiometer with a 6 mm Dia. Shaft, 10k, +/-20%, Through Hole", "", "20 mm"
+END_PART
+
+END.

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP R9011-1-10K
+D Potentiometer: shaft; single turn; 10k; 125mW; +/-20%; THT; 6mm
+K
+F https://www.tme.eu/Document/04583ac39161600e9684e4ace74c9dee/R9011.pdf
+$ENDCMP
+#
+#End Doc Library

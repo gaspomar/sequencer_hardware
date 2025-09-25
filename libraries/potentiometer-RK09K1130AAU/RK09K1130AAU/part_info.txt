@@ -1,0 +1,9 @@
+Manufacturer=ALPS Electric
+PartNumber=RK09K1130AAU
+PartCategory=Variable Resistor
+PackageCategory=Other
+PinCount=5
+Version=1.2
+Released=2025-07-27 08:43:35
+Downloaded=2025-08-30 21:52:31
+3D=Y

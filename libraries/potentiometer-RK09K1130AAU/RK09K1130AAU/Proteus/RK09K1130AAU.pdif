@@ -1,0 +1,161 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "RK09K1130AAU"
+   (description "Alps RK09K Series Potentiometer with a 6 mm Dia. Shaft, 10k, +/-20%, Through Hole")
+   (family "ANA")
+   (package "RK09K1130AAU")
+   (attribute "Datasheet Link" "")
+   (attribute "Geometry.Height" "20mm")
+   (attribute "Mouser Part Number" "688-RK09K1130AAU")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Alps-Alpine/RK09K1130AAU?qs=nR5Mw3RKkX5HP5su8yRQ2A%3D%3D")
+   (attribute "Manufacturer_Name" "ALPS Electric")
+   (attribute "Manufacturer_Part_Number" "RK09K1130AAU")
+   (gate
+    (symbol "RK09K1130AAU")
+    (pin "CCW" 1 PS)
+    (pin "WIPER" 2 PS)
+    (pin "CW" 3 PS)
+    (pin "MH_1" 4 PS)
+    (pin "MH_2" 5 PS)
+   )
+  )
+  (symbol "RK09K1130AAU"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 1000 100) (pt 1000 -300) (pt 200 -300) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1200 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "RK09K1130AAU"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.4 12.5)
+      (pt 7.4 12.5)
+      (pt 7.4 0.5)
+      (pt -2.4 0.5)
+      (pt -2.4 12.5))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -4.978 13.5)
+      (pt 9.978 13.5)
+      (pt 9.978 -1.75)
+      (pt -4.978 -1.75)
+      (pt -4.978 13.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -2.4 9.8)
+      (pt -2.4 12.5)
+      (pt 7.4 12.5)
+      (pt 7.4 9.8))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -2.4 4.2)
+      (pt -2.4 0.5)
+      (pt -1.5 0.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 7.4 4.2)
+      (pt 7.4 0.5)
+      (pt 6.1 0.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt 0 -1.2)
+      (arc (pt 0.000 -1.200) (pt -0.050 -1.300) (pt 0.050 -1.200) (start 180.0) (sweep 90.0))
+      (pt 0 -1.3)
+      (arc (pt 0.000 -1.300) (pt -0.050 -1.300) (pt 0.050 -1.200) (start 180.0) (sweep -90.0))
+      (pt 0 -1.2))))
+   (leg 1 (pt 0.000 0.000) (padstack 1))
+   (leg 2 (pt 2.500 0.000) (padstack 0))
+   (leg 3 (pt 5.000 0.000) (padstack 0))
+   (leg 4 (pt -1.900 7.000) (padstack 4))
+   (leg 5 (pt 6.900 7.000) (padstack 5))
+   (padstack 0
+    (hole 1)
+    (plated true)
+    (pad (layer TCOP) (round 1.500))
+    (pad (layer INNER) (round 1.500))
+    (pad (layer BCOP) (round 1.500))
+   )
+   (padstack 1
+    (hole 1)
+    (plated true)
+    (pad (layer TCOP) (square 1.500))
+    (pad (layer INNER) (round 1.500))
+    (pad (layer BCOP) (square 1.500))
+   )
+   (padstack 4
+    (hole 2.77)
+    (plated true)
+    (pad (layer TCOP) (round 4.155))
+    (pad (layer INNER) (round 4.155))
+    (pad (layer BCOP) (round 4.155))
+   )
+   (padstack 5
+    (hole 2.77)
+    (plated true)
+    (pad (layer TCOP) (round 4.155))
+    (pad (layer INNER) (round 4.155))
+    (pad (layer BCOP) (round 4.155))
+   )
+   (model "RK09K1130AAU.stp"
+    (euler 180 0 180)
+    (offset 2.5 6.940000057220459 6.400000095367432)
+   )
+  )
+ )
+)

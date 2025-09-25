@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-16022024-052516";"";
+"REFERENCE";"630-0500";"";
+"rs_stock_number";"1806713";"";
+"TraceParts.PartTitle";"5 Way DIN 45 Degree Nickel Flanged Panel";"";
+"url";"https://uk.rs-online.com/web/p/din-connectors/1806713//?cm_mmc=aff-_-uk-_-traceparts-_-1806713";"";
+"SUPPLIER_NAME";"RS Components";"";
+"SUPPLIER";"Deltron";"";
+"DESIGN";"5 Way DIN 45 Degree Nickel Flanged Panel";"";
+"TraceParts.InstanceId";"90-16022024-0525162N3XX9WWY2MK673V115V3T3RA";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.2";"";

@@ -1,0 +1,16 @@
+.RK09K1130AAU :1 ;Alps RK09K Series Potentiometer with a 6 mm Dia. Shaft, 10k, +/-20%, Through Hole
+RK09K1130AAU
+*STM VR
+*NGS
+*PLB 1="CCW" 2="WIPER" 3="CW" 4="MH_1" 5="MH_2"
+*MXP 5
+*DFN RK09K1130AAU
+~!Mouser Part Number (688-RK09K1130AAU)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Alps-Alpine/RK09K1130AAU?qs=nR5Mw3RKkX5HP5su8yRQ2A%3D%3D)
+~!Manufacturer_Name (ALPS Electric)
+~!Manufacturer_Part_Number (RK09K1130AAU)
+~!Link Datasheet (-)
+~!Height (20mm)
+~!3D_Model (RK09K1130AAU)
+RK09K1130AAU
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 
